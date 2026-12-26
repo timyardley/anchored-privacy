@@ -4,7 +4,7 @@ title: Anchored Privacy Policy
 
 # Anchored Privacy Policy
 
-Effective date: December 24, 2026
+Effective date: December 26, 2026
 
 Anchored is an iPhone app, published by Tim Yardley, that alerts you when a name or word you choose is spoken near you. This policy says what the app does with information. Questions can be sent to anchored@haveheart.com.
 
@@ -16,12 +16,12 @@ Anchored is an iPhone app, published by Tim Yardley, that alerts you when a name
 
 ## Microphone and audio
 
-Anchored uses the microphone only while a listening session is running. You start and stop each session. A session keeps running when the app is in the background or the screen is locked. Audio is held in memory only long enough to be recognized.
+Anchored uses the microphone only while a listening session is running, which you start and stop, and during the microphone test offered the first time you set up the app. The test starts when you continue from the name screen, lasts at most 30 seconds while it waits to hear the name, and saves nothing and sends no notification. A session keeps running when the app is in the background or the screen is locked. Audio is held in memory only long enough to be recognized.
 
 ## What is stored on your iPhone
 
-- **Session transcript.** While a session runs, the app holds the text of the whole session in memory. It stays there until you start another session or the app is closed. It is written to a file only if you choose to save it, in the place you pick.
-- **Saved moments.** When one of your names or words is heard, the app saves the word, a short transcript around it, the time, and, when available, a summary and its translation. A random identifier created by the app, used to tell devices apart, is stored with each moment.
+- **Session transcript.** While a session runs, the app holds the text of the whole session in memory. It stays there until you start another session or the app is closed. It is written to a file only if you choose to save it (an Anchored Plus feature), in the place you pick.
+- **Saved moments.** When one of your names or words is heard, the app saves the word, a short transcript around it, the time, and, with Anchored Plus and when available, a summary and its translation. A random identifier created by the app, used to tell devices apart, is stored with each moment.
 - **Settings.** Your names and words, alternate spellings, pronunciations, spaces, and preferences. To improve recognition, the app may also build speech recognition files from your names and words.
 - **Downloaded models.** If you choose Noisy rooms mode, the speech model it needs.
 
@@ -46,7 +46,7 @@ No audio, transcript, name, or word is sent in any of these cases.
 
 ## iCloud sync (Anchored Plus)
 
-If you have Anchored Plus and turn on iCloud sync, your saved moments, including their transcripts and summaries, are copied to your private iCloud database, which Apple operates. The publisher cannot read them. Settings are not synced. Sync is off unless you turn it on. Apple's handling of iCloud data is described in [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+If you have Anchored Plus and turn on iCloud sync, your saved moments, including their transcripts and summaries, are copied to your private iCloud database, which Apple operates. The publisher cannot read them. Settings are not synced. Sync is off unless you turn it on. If you turn sync off, or no longer have Anchored Plus, the app stops syncing: your moments stay on your iPhone, and the copy already in iCloud is not deleted. Apple's handling of iCloud data is described in [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
 ## Information Apple or you may send to the publisher
 
@@ -55,7 +55,7 @@ If you have Anchored Plus and turn on iCloud sync, your saved moments, including
 
 ## Keeping and deleting
 
-- Saved moments are kept until you delete them. You archive a moment first; you can then delete it, and an archived moment is deleted automatically after 30 days, the next time the app is opened.
+- Saved moments are kept until you delete them, except that without Anchored Plus the app keeps your latest 10 moments, not counting archived ones, and deletes the oldest when a new one is saved. If you had Anchored Plus and no longer do, a longer history is not cut back: each new moment replaces the oldest one. You archive a moment first; you can then delete it, and an archived moment is deleted automatically after 30 days, the next time the app is opened.
 - Deleting the app removes what it stored on the iPhone. It does not remove transcript files you saved elsewhere, copies in iCloud, or device backups, which you manage in the Files app and iOS Settings.
 
 ## Other people
