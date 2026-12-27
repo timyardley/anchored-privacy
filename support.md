@@ -25,8 +25,8 @@ Apple handles all App Store payments and refunds. Request one at [reportaproblem
 **How do I keep my saved moments on a new iPhone or iPad?**
 With Plus, turn on iCloud sync under Settings > Plus, signed in to iCloud. Do the same on the new device. Saved moments aren't part of device backups, so without sync they stay on the old one.
 
-**What happens if I switch iCloud accounts while sync is on?**
-An account switch pauses syncing: nothing is uploaded or downloaded, and your moments stay on your device. Anchored's Settings explains the switch and asks you to confirm it. Confirming removes the synced moments from your device and starts syncing with the new account. Moments already uploaded stay in the old account's iCloud. Any that weren't uploaded yet, including ones saved since you switched accounts, are deleted for good. Moments that were never synced are kept and uploaded to the signed-in account. Choosing Not Now leaves everything as it is. If Anchored doesn't offer the choice right after you sign in to the new account, close and reopen it.
+**What happens to my moments if I switch iCloud accounts?**
+If sync is on, an account switch pauses it: nothing is uploaded or downloaded, and your moments stay on your device. Anchored's Settings explains the switch and asks you to confirm it. If sync was off when you switched, Anchored asks when you next turn it on. Confirming deletes your saved moments from your device, including archived ones and any saved while sync was off or paused, and starts syncing with the new account. Moments already uploaded stay in the old account's iCloud; the rest are deleted for good. Deletions and other changes that weren't uploaded are lost too, so iCloud keeps the earlier version. The exception: moments Anchored still hasn't been able to move into iCloud sync are kept and uploaded to the signed-in account. Choosing Not Now leaves everything as it is. If Anchored doesn't offer the choice right after you sign in to the new account, close and reopen it.
 
 **Why is there no summary?**
 Summaries need Anchored Plus and a device with Apple Intelligence turned on and ready.
