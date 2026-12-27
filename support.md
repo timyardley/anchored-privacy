@@ -5,28 +5,31 @@ permalink: /support/
 
 # Anchored Support
 
-Anchored is an iPhone app that alerts you when a name or word you choose is spoken near you.
+Anchored is an app for iPhone and iPad that alerts you when a name or word you choose is spoken near you.
 
 **Contact:** anchored@haveheart.com
 
-Please include your iPhone model, your iOS version and what you were doing when the problem happened. Don't send transcripts of other people unless you have their permission.
+Please include your iPhone or iPad model, your iOS or iPadOS version and what you were doing when the problem happened. Don't send transcripts of other people unless you have their permission.
 
 ## Common questions
 
 **What is free, and what does Anchored Plus add?**
-Listening and alerts are free and unlimited. Without Plus you can have up to 3 names or words, and Anchored keeps your latest 10 saved moments. Anchored Plus removes those limits and adds saving session transcripts, plus summaries and their translation on iPhones with Apple Intelligence, and iCloud sync of saved moments. It is a one-time purchase, not a subscription, and Family Sharing lets your family group use it.
+Listening and alerts are free and unlimited. Without Plus you can have up to 3 names or words, and Anchored keeps your latest 10 saved moments. Anchored Plus removes those limits and adds saving session transcripts, plus summaries and their translation on devices with Apple Intelligence, and iCloud sync of saved moments. It is a one-time purchase, not a subscription, and Family Sharing lets your family group use it.
 
 **I bought Plus and the app doesn't show it.**
 Sign in with the Apple Account you bought it with, then go to Settings > Plus and tap Restore Purchases. If it still doesn't appear, email us. If Settings says Plus is unavailable, check your connection and try again later.
 
 **Can I get a refund?**
-Apple handles all App Store payments and refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you lose Plus, Anchored doesn't delete your saved history all at once: each new moment replaces the oldest one.
+Apple handles all App Store payments and refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you lose Plus, Anchored doesn't delete your saved history all at once: each new moment replaces your oldest group of moments.
 
-**How do I keep my saved moments on a new iPhone?**
-With Plus, turn on iCloud sync under Settings > Plus, signed in to iCloud. Do the same on the new iPhone. Saved moments aren't part of iPhone backups, so without sync they stay on the old one.
+**How do I keep my saved moments on a new iPhone or iPad?**
+With Plus, turn on iCloud sync under Settings > Plus, signed in to iCloud. Do the same on the new device. Saved moments aren't part of device backups, so without sync they stay on the old one.
+
+**What happens if I switch iCloud accounts while sync is on?**
+An account switch pauses syncing: nothing is uploaded or downloaded, and your moments stay on your device. Anchored's Settings explains the switch and asks you to confirm it. Confirming removes the synced moments from your device and starts syncing with the new account. Moments already uploaded stay in the old account's iCloud. Any that weren't uploaded yet, including ones saved since you switched accounts, are deleted for good. Moments that were never synced are kept and uploaded to the signed-in account. Choosing Not Now leaves everything as it is. If Anchored doesn't offer the choice right after you sign in to the new account, close and reopen it.
 
 **Why is there no summary?**
-Summaries need Anchored Plus and an iPhone with Apple Intelligence turned on and ready.
+Summaries need Anchored Plus and a device with Apple Intelligence turned on and ready.
 
 **Does it work during calls?**
 Anchored listens through the microphone. It can't hear call audio that plays only in your headphones.
@@ -37,14 +40,20 @@ Check that a listening session is running and that your name or word is in your 
 **It stopped listening after a phone call.**
 iOS does not give the microphone back to an app in the background after a call. Open Anchored to carry on.
 
+**Does it work with my iPad's cover closed?**
+It may not. On iPads from 2020 on, closing an Apple or other MFi-compliant case [turns off the microphone](https://support.apple.com/guide/security/hardware-microphone-disconnect-secbbd20b00b/web). Keep the cover open while a session runs.
+
+**Why doesn't my iPad vibrate?**
+iPads don't vibrate for app alerts. With Anchored open, an alert shows only on screen.
+
 **Does it record audio?**
-No. Speech is turned into text on your iPhone and the audio is never saved.
+No. Speech is turned into text on your device and the audio is never saved.
 
 **It asks to download something.**
 iOS may need to download a language from Apple before Anchored can recognize speech. Noisy rooms mode also needs a speech model, which the app downloads only if you agree. You can remove it under Downloaded models in Anchored's settings.
 
 **How do I delete saved moments?**
-Archive a moment, then delete it. Archived moments are also deleted automatically after 30 days, the next time you open the app. Deleting the app removes what it stored on the iPhone, but not transcript files you saved elsewhere or your device backups.
+Archive a moment, then delete it. Archived moments are also deleted automatically after 30 days, the next time you open the app. Deleting the app removes what it stored on the device, but not transcript files you saved elsewhere or your device backups.
 
 **Can I turn off the lock screen indicator?**
 Yes, with "Show lock screen indicator" in Anchored's settings. Turn it off before you start a session.
