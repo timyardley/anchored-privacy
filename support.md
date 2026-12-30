@@ -3,13 +3,18 @@ title: Anchored Support
 permalink: /support/
 ---
 
+---
+title: Anchored Support
+permalink: /support/
+---
+
 # Anchored Support
 
-Anchored is an app for iPhone and iPad that alerts you when a name or word you choose is spoken near you.
+Anchored is an app for iPhone, iPad and Mac that alerts you when a name or word you choose is spoken near you or, on a Mac, played by the Mac.
 
 **Contact:** anchored@haveheart.com
 
-Please include your iPhone or iPad model, your iOS or iPadOS version and what you were doing when the problem happened. Don't send transcripts of other people unless you have their permission.
+Please include your iPhone, iPad or Mac model, your iOS, iPadOS or macOS version and what you were doing when the problem happened. Don't send transcripts of other people unless you have their permission.
 
 ## Common questions
 
@@ -22,7 +27,7 @@ Sign in with the Apple Account you bought it with, then go to Settings > Plus an
 **Can I get a refund?**
 Apple handles all App Store payments and refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you lose Plus, Anchored doesn't delete your saved history all at once: each new moment replaces your oldest group of moments.
 
-**How do I keep my saved moments on a new iPhone or iPad?**
+**How do I keep my saved moments on a new iPhone, iPad or Mac?**
 With Plus, turn on iCloud sync under Settings > Plus, signed in to iCloud. Do the same on the new device. Saved moments aren't part of device backups, so without sync they stay on the old one.
 
 **What happens to my moments if I switch iCloud accounts?**
@@ -32,10 +37,16 @@ If sync is on, an account switch pauses it: nothing is uploaded or downloaded, a
 Summaries need Anchored Plus and a device with Apple Intelligence turned on and ready.
 
 **Does it work during calls?**
-Anchored listens through the microphone. It can't hear call audio that plays only in your headphones.
+On iPhone and iPad Anchored listens through the microphone. It can't hear call audio that plays only in your headphones. On a Mac, with System Audio as the input, it hears what the Mac plays, headphones included, but not your own voice. Don't use it to capture a call unless everyone on it has agreed.
+
+**Where is it on my Mac?**
+Anchored runs in the menu bar. Click the anchor icon to open it, or right-click it to start or stop a session, open Settings or quit. If the menu bar has no room for the icon, open Anchored again from Applications.
+
+**My Mac session hears nothing.**
+With System Audio, turn Anchored on in System Settings under Privacy & Security > Screen & System Audio Recording, then stop and start the session. With Microphone, turn it on under Privacy & Security > Microphone. You choose the input in Anchored under Settings > General.
 
 **It didn't alert me.**
-Check that a listening session is running and that your name or word is in your list. Allow the microphone and notifications for Anchored in the iOS Settings app. If people say the name differently from how it is spelled, add an alternate spelling. Recognition is not perfect, especially with background noise or distance, so don't rely on Anchored for anything where a missed alert could cause harm.
+Check that a listening session is running and that your name or word is in your list. Allow the microphone (or, on a Mac, system audio recording) and notifications for Anchored in your device's settings. Alerts are Time Sensitive, so a Focus lets them through unless you turn that off for Anchored or the Focus. If people say the name differently from how it is spelled, add an alternate spelling. Recognition is not perfect, especially with background noise or distance, so don't rely on Anchored for anything where a missed alert could cause harm.
 
 **It stopped listening after a phone call.**
 iOS does not give the microphone back to an app in the background after a call. Open Anchored to carry on.
@@ -56,7 +67,7 @@ iOS may need to download a language from Apple before Anchored can recognize spe
 Archive a moment, then delete it. Archived moments are also deleted automatically after 30 days, the next time you open the app. Deleting the app removes what it stored on the device, but not transcript files you saved elsewhere or your device backups. The record of an Anchored Plus purchase kept in the Keychain may remain; see the [privacy policy](https://timyardley.github.io/anchored-privacy/).
 
 **Can I turn off the lock screen indicator?**
-Yes, with "Show lock screen indicator" in Anchored's settings. Turn it off before you start a session.
+On iPhone and iPad, yes, with "Show lock screen indicator" in Anchored's settings. Turn it off before you start a session.
 
 ## Privacy
 

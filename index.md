@@ -6,7 +6,7 @@ title: Anchored Privacy Policy
 
 Effective date: December 29, 2026
 
-Anchored is an app for iPhone and iPad, published by Tim Yardley, that alerts you when a name or word you choose is spoken near you. This policy says what the app does with information. Questions can be sent to anchored@haveheart.com.
+Anchored is an app for iPhone, iPad and Mac, published by Tim Yardley, that alerts you when a name or word you choose is spoken near you or, on a Mac, played by the Mac. This policy says what the app does with information. Questions can be sent to anchored@haveheart.com.
 
 ## Summary
 
@@ -14,27 +14,29 @@ Anchored is an app for iPhone and iPad, published by Tim Yardley, that alerts yo
 - The publisher does not receive your audio, transcripts, names, or settings. Anchored has no accounts, advertising, analytics, or tracking.
 - Saved moments stay on your device unless you save a copy somewhere else or turn on iCloud sync. Your settings, including your names and words, may be part of your device backups, and notification excerpts can appear on paired devices.
 
-## Microphone and audio
+## Microphone and system audio
 
-Anchored uses the microphone only while a listening session is running, which you start and stop, and during the microphone test offered the first time you set up the app. The test starts when you continue from the name screen, lasts at most 30 seconds while it waits to hear the name, and saves nothing and sends no notification. A session keeps running when the app is in the background or the screen is locked. Audio is held in memory only long enough to be recognized.
+Anchored listens only while a listening session is running, which you start and stop, and during the microphone test offered the first time you set up the app. The test starts when you continue from the name screen, lasts at most 30 seconds while it waits to hear the name, and saves nothing and sends no notification. A session keeps running when the app is in the background or, on iPhone and iPad, when the screen is locked. Audio is held in memory only long enough to be recognized.
+
+On iPhone and iPad a session listens through the microphone. On a Mac you choose what it listens to: the audio the Mac is playing (system audio, the default), such as a video or a meeting in another app, or the microphone. System audio can include what other people say in a call. It is handled like microphone audio: turned into text on the Mac, never saved and never sent. macOS asks for your permission before Anchored can record it. The first-run test always uses the microphone.
 
 ## What is stored on your device
 
-- **Session transcript.** While a session runs, the app holds the text of the whole session in memory. It stays there until you start another session or the app is closed. It is written to a file only if you choose to save it (an Anchored Plus feature), in the place you pick. While the save screen is open, a temporary copy of the text is kept in the app's own storage on your device, and the app deletes it when you finish or cancel saving. If the save screen is closed some other way, the copy is deleted the next time a session starts or the app is launched again.
+- **Session transcript.** While a session runs, the app holds the text of the whole session in memory. It stays there until you start another session or the app is closed. It is written to a file only if you choose to save it (an Anchored Plus feature), in the place you pick. On iPhone and iPad, while the save screen is open, a temporary copy of the text is kept in the app's own storage on your device, and the app deletes it when you finish or cancel saving. If the save screen is closed some other way, the copy is deleted the next time a session starts or the app is launched again.
 - **Saved moments.** When one of your names or words is heard, the app saves the word, a short transcript around it, the time, and, with Anchored Plus and when available, a summary and its translation. A random identifier created by the app, used to tell devices apart, is stored with each moment.
 - **Settings.** Your names and words, alternate spellings, pronunciations, spaces, and preferences. To improve recognition, the app may also build speech recognition files from your names and words.
 - **Downloaded models.** If you choose Noisy rooms mode, the speech model it needs.
-- **Purchase record.** If you have bought Anchored Plus, the date the app last confirmed the purchase with the App Store, kept in the iOS Keychain on this device. It is never sent to the publisher.
+- **Purchase record.** If you have bought Anchored Plus, the date the app last confirmed the purchase with the App Store, kept in the system Keychain on this device. It is never sent to the publisher.
 
 Summaries are written by Apple's on-device language model, and translations by Apple's on-device translation.
 
 ## Device backups
 
-Saved moments and downloaded models are excluded from iCloud and computer backups. Your settings, including your names and words and any speech recognition files built from them, may be included in your device backups. A transcript file you save is backed up or synced according to where you put it.
+Saved moments and downloaded models are excluded from iCloud, computer and Time Machine backups. Your settings, including your names and words and any speech recognition files built from them, may be included in your device backups. A transcript file you save is backed up or synced according to where you put it.
 
 ## What appears on your screen
 
-A notification shows the name or word that was heard with a short excerpt of the transcript or a summary. Notifications can appear on the lock screen and on paired devices such as Apple Watch, depending on your settings. While a session runs, a Live Activity on the lock screen, and in the Dynamic Island on models that have one, shows that Anchored is listening and can show the word just heard. You can control notifications and previews in the iOS Settings app, and turn the Live Activity off in Anchored's settings.
+A notification shows the name or word that was heard with a short excerpt of the transcript or a summary, unless you turn off "Show words in notifications" in Anchored's settings. Notifications can appear on the lock screen and on paired devices such as Apple Watch, depending on your settings. While a session runs on iPhone or iPad, a Live Activity on the lock screen, and in the Dynamic Island on models that have one, shows that Anchored is listening and can show the word just heard; on a Mac, the menu bar icon shows that it is listening. You can control notifications and previews in your device's Settings, and turn the Live Activity off in Anchored's settings.
 
 ## When the app uses the network
 
@@ -51,14 +53,14 @@ If you have Anchored Plus and turn on iCloud sync, your saved moments, including
 
 ## Information Apple or you may send to the publisher
 
-- If you have chosen in iOS Settings to share analytics with app developers, Apple may give the publisher crash reports and usage statistics.
+- If you have chosen in your device's settings to share analytics with app developers, Apple may give the publisher crash reports and usage statistics.
 - If you email the publisher, your address and message are received and used to answer you.
 
 ## Keeping and deleting
 
 - Saved moments are kept until you delete them, except that without Anchored Plus the free version keeps the latest 10 moments, not counting archived ones: a new moment saved past that replaces your oldest group of moments. A longer history is never cut back at once — if you had Anchored Plus and no longer do, or if restoring an archive put you above 10, the moments above the cap stay until each new moment replaces your oldest group of moments. You archive a moment first; you can then delete it, and an archived moment is deleted automatically after 30 days, the next time the app is opened.
 - If you switch iCloud accounts and choose Start Fresh Sync, the moments in sync are removed from this device; copies already uploaded stay in the old account's iCloud.
-- Deleting the app removes what it stored on the device. It does not remove transcript files you saved elsewhere, copies in iCloud, or device backups, which you manage in the Files app and iOS Settings. The Anchored Plus purchase record in the Keychain may remain on the device after you delete the app or sign out of the buying account. After 30 days without a new confirmation from the App Store, it no longer unlocks Plus.
+- Deleting the app removes what it stored on the device. It does not remove transcript files you saved elsewhere, copies in iCloud, or device backups, which you manage yourself, for example in the Files app, the Finder and your device's settings. The Anchored Plus purchase record in the Keychain may remain on the device after you delete the app or sign out of the buying account. After 30 days without a new confirmation from the App Store, it no longer unlocks Plus.
 
 ## Other people
 
