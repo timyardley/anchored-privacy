@@ -4,7 +4,7 @@ title: Anchored Privacy Policy
 
 # Anchored Privacy Policy
 
-Effective date: December 27, 2026
+Effective date: December 29, 2026
 
 Anchored is an app for iPhone and iPad, published by Tim Yardley, that alerts you when a name or word you choose is spoken near you. This policy says what the app does with information. Questions can be sent to anchored@haveheart.com.
 
@@ -24,6 +24,7 @@ Anchored uses the microphone only while a listening session is running, which yo
 - **Saved moments.** When one of your names or words is heard, the app saves the word, a short transcript around it, the time, and, with Anchored Plus and when available, a summary and its translation. A random identifier created by the app, used to tell devices apart, is stored with each moment.
 - **Settings.** Your names and words, alternate spellings, pronunciations, spaces, and preferences. To improve recognition, the app may also build speech recognition files from your names and words.
 - **Downloaded models.** If you choose Noisy rooms mode, the speech model it needs.
+- **Purchase record.** If you have bought Anchored Plus, the date the app last confirmed the purchase with the App Store, kept in the iOS Keychain on this device. It is never sent to the publisher.
 
 Summaries are written by Apple's on-device language model, and translations by Apple's on-device translation.
 
@@ -57,7 +58,7 @@ If you have Anchored Plus and turn on iCloud sync, your saved moments, including
 
 - Saved moments are kept until you delete them, except that without Anchored Plus the free version keeps the latest 10 moments, not counting archived ones: a new moment saved past that replaces your oldest group of moments. A longer history is never cut back at once — if you had Anchored Plus and no longer do, or if restoring an archive put you above 10, the moments above the cap stay until each new moment replaces your oldest group of moments. You archive a moment first; you can then delete it, and an archived moment is deleted automatically after 30 days, the next time the app is opened.
 - If you switch iCloud accounts and choose Start Fresh Sync, the moments in sync are removed from this device; copies already uploaded stay in the old account's iCloud.
-- Deleting the app removes what it stored on the device. It does not remove transcript files you saved elsewhere, copies in iCloud, or device backups, which you manage in the Files app and iOS Settings.
+- Deleting the app removes what it stored on the device. It does not remove transcript files you saved elsewhere, copies in iCloud, or device backups, which you manage in the Files app and iOS Settings. The Anchored Plus purchase record in the Keychain may remain on the device after you delete the app or sign out of the buying account. After 30 days without a new confirmation from the App Store, it no longer unlocks Plus.
 
 ## Other people
 

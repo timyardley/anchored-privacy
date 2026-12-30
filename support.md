@@ -14,7 +14,7 @@ Please include your iPhone or iPad model, your iOS or iPadOS version and what yo
 ## Common questions
 
 **What is free, and what does Anchored Plus add?**
-Listening and alerts are free and unlimited. Without Plus you can have up to 3 names or words, and Anchored keeps your latest 10 saved moments. Anchored Plus removes those limits and adds saving session transcripts, plus summaries and their translation on devices with Apple Intelligence, and iCloud sync of saved moments. It is a one-time purchase, not a subscription, and Family Sharing lets your family group use it.
+Listening and alerts are free. Without Plus, Anchored listens for up to 3 names or words, each with up to 3 other spellings, and keeps your latest 10 saved moments. Anchored Plus removes those limits and adds saving session transcripts, plus summaries and their translation on devices with Apple Intelligence, and iCloud sync of saved moments. It is a one-time purchase, not a subscription, and Family Sharing lets your family group use it.
 
 **I bought Plus and the app doesn't show it.**
 Sign in with the Apple Account you bought it with, then go to Settings > Plus and tap Restore Purchases. If it still doesn't appear, email us. If Settings says Plus is unavailable, check your connection and try again later.
@@ -53,7 +53,7 @@ No. Speech is turned into text on your device and the audio is never saved.
 iOS may need to download a language from Apple before Anchored can recognize speech. Noisy rooms mode also needs a speech model, which the app downloads only if you agree. You can remove it under Downloaded models in Anchored's settings.
 
 **How do I delete saved moments?**
-Archive a moment, then delete it. Archived moments are also deleted automatically after 30 days, the next time you open the app. Deleting the app removes what it stored on the device, but not transcript files you saved elsewhere or your device backups.
+Archive a moment, then delete it. Archived moments are also deleted automatically after 30 days, the next time you open the app. Deleting the app removes what it stored on the device, but not transcript files you saved elsewhere or your device backups. The record of an Anchored Plus purchase kept in the Keychain may remain; see the [privacy policy](https://timyardley.github.io/anchored-privacy/).
 
 **Can I turn off the lock screen indicator?**
 Yes, with "Show lock screen indicator" in Anchored's settings. Turn it off before you start a session.
