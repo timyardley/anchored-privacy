@@ -10,13 +10,13 @@ Anchored is an app for iPhone, iPad and Mac, published by Tim Yardley, that aler
 
 ## Summary
 
-- Speech is turned into text on your device. Audio is never saved, and the app never sends audio anywhere.
+- Speech is turned into text on your device. Audio is never saved, and the app never sends audio anywhere. If you turn on "Clearer saved transcripts", the app holds up to a few minutes of the latest audio in memory while you listen, so it can transcribe that stretch again; older audio is discarded as you go and when listening pauses, the rest shortly after you stop, and none of it is written to storage.
 - The publisher does not receive your audio, transcripts, names, or settings. Anchored has no accounts, advertising, analytics, or tracking.
 - Saved moments stay on your device unless you save a copy somewhere else or turn on iCloud sync. Your settings, including your names and words, may be part of your device backups, and notification excerpts can appear on paired devices.
 
 ## Microphone and system audio
 
-Anchored listens only while a listening session is running, which you start and stop, and during the microphone test offered the first time you set up the app. The test starts when you continue from the name screen, lasts at most 30 seconds while it waits to hear the name, and saves nothing and sends no notification. A session keeps running when the app is in the background or, on iPhone and iPad, when the screen is locked. Audio is held in memory only long enough to be recognized.
+Anchored listens only while a listening session is running, which you start and stop, and during the microphone test offered the first time you set up the app. The test starts when you continue from the name screen, lasts at most 30 seconds while it waits to hear the name, and saves nothing and sends no notification. A session keeps running when the app is in the background or, on iPhone and iPad, when the screen is locked. Audio is held in memory only long enough to be recognized, or, with "Clearer saved transcripts" on, for up to a few minutes so that a saved moment can be transcribed again.
 
 On iPhone and iPad a session listens through the microphone. On a Mac you choose what it listens to: the audio the Mac is playing (system audio, the default), such as a video or a meeting in another app, or the microphone. System audio can include what other people say in a call. It is handled like microphone audio: turned into text on the Mac, never saved and never sent. macOS asks for your permission before Anchored can record it. The first-run test always uses the microphone.
 
