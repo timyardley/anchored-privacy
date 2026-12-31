@@ -8,6 +8,11 @@ title: Anchored Support
 permalink: /support/
 ---
 
+---
+title: Anchored Support
+permalink: /support/
+---
+
 # Anchored Support
 
 Anchored is an app for iPhone, iPad and Mac that alerts you when a name or word you choose is spoken near you or, on a Mac, played by the Mac.
@@ -23,6 +28,9 @@ Listening and alerts are free. Without Plus, Anchored listens for up to 3 names 
 
 **I bought Plus and the app doesn't show it.**
 Sign in with the Apple Account you bought it with, then go to Settings > Plus and tap Restore Purchases. If it still doesn't appear, email us. If Settings says Plus is unavailable, check your connection and try again later.
+
+**Why did my music stop when I started listening?**
+On iPhone, starting a session stops music that is playing, and stopping the session doesn't start it again. Press play in your music app.
 
 **Can I get a refund?**
 Apple handles all App Store payments and refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). If you lose Plus, Anchored doesn't delete your saved history all at once: each new moment replaces your oldest group of moments.
