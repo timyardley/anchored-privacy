@@ -3,16 +3,6 @@ title: Anchored Support
 permalink: /support/
 ---
 
----
-title: Anchored Support
-permalink: /support/
----
-
----
-title: Anchored Support
-permalink: /support/
----
-
 # Anchored Support
 
 Anchored is an app for iPhone, iPad and Mac that alerts you when a name or word you choose is spoken near you or, on a Mac, played by the Mac.
